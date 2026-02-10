@@ -19,6 +19,6 @@ public class weatherRequestBuilder {
                 .then()
                 .extract().response();
 
-
+return response;
     }
 }
